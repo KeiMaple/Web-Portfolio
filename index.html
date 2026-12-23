@@ -87,7 +87,6 @@
           <span class="tag">DEC 2026 · CYBER404 ARENA</span>
         </div>
         <p class="mb-4 mt-2 text-lg font-extrabold text-rose">7th place · Team HindiMananalo</p>
-        <a href="https://raijin-ctf-2026.online/users/160" target="_blank" rel="noopener" class="mb-4 inline-block font-pixel text-lg text-rose underline underline-offset-4 hover:text-ink">View my Raijin profile →</a>
         <div class="flex flex-wrap gap-7">
           <ul class="m-0 flex-[1_1_320px] list-disc pl-5 text-base leading-[1.65]">
             <li>Team's top contributor: 9,850 of 12,350 points (~80%) and 49 of 66 challenges solved (~74%).</li>
@@ -100,6 +99,7 @@
             <p class="m-0 text-[15px] leading-relaxed">One of only 7 competitors to solve it. Traced clues through Facebook edit histories and paste sites, set DevTools breakpoints to unlock an encrypted note, pulled a ZIP password from YouTube metadata, and found a hidden QR code with steganography tools.</p>
           </div>
         </div>
+        <a href="https://raijin-ctf-2026.online/users/160" target="_blank" rel="noopener" class="mt-5 inline-block font-pixel text-lg text-rose underline underline-offset-4 hover:text-ink">View my Raijin profile →</a>
       </article>
 
       <article class="card bg-lilac">
@@ -112,8 +112,8 @@
           <li>24 correct submissions against 3 incorrect (89% solve rate).</li>
           <li>Solved across 7 categories, led by web exploitation (7).</li>
         </ul>
-        <a href="https://ajccbc-ctf.armstrongtechs.com/users/2797" target="_blank" rel="noopener" class="mb-4 inline-block font-pixel text-lg text-[#a04a6b] underline underline-offset-4 hover:text-ink">View my scoreboard profile →</a>
         <div class="flex flex-wrap gap-2"><span class="chip bg-white">Web (7)</span><span class="chip bg-white">Networking (3)</span><span class="chip bg-white">Crypto (3)</span><span class="chip bg-white">Reverse Eng. (3)</span><span class="chip bg-white">Mobile (3)</span><span class="chip bg-white">Stego (3)</span><span class="chip bg-white">Forensics (2)</span></div>
+        <a href="https://ajccbc-ctf.armstrongtechs.com/users/2797" target="_blank" rel="noopener" class="mt-5 inline-block font-pixel text-lg text-[#a04a6b] underline underline-offset-4 hover:text-ink">View my scoreboard profile →</a>
       </article>
 
       <article class="card bg-butter">
@@ -138,8 +138,13 @@
       <article class="card bg-white">
         <span class="tag">DESKTOP APP · JAVA</span>
         <h3 class="mb-3 mt-2 font-pixel text-[28px]">Bakery Management App</h3>
-        <p class="mb-4 mt-0 text-base leading-relaxed">A desktop app for running a bakery. I built the JavaFX interface and app setup, designed a SQLite schema for products, orders and order items linked through JDBC so data persists, and developed an object-oriented backend with AI-assisted development.</p>
-        <div class="flex flex-wrap gap-2"><span class="chip bg-sky">Java</span><span class="chip bg-sky">JavaFX</span><span class="chip bg-sky">SQLite</span><span class="chip bg-sky">JDBC</span></div>
+        <p class="mb-3 mt-0 text-base leading-relaxed">A desktop app for running a bakery. I built the JavaFX interface and an object-oriented backend.</p>
+        <ul class="mb-4 mt-0 list-disc pl-5 text-base leading-[1.65]">
+          <li><strong>Architecture:</strong> layered design (services, DAOs, models) so subsystems stay decoupled.</li>
+          <li><strong>Database:</strong> normalized SQLite schema with an <code class="font-bold">order_items</code> junction table, connected through JDBC.</li>
+          <li><strong>Reliability:</strong> <code class="font-bold">PreparedStatement</code> against SQL injection and ACID transactions, so an order, stock change and payment succeed or fail together.</li>
+        </ul>
+        <div class="flex flex-wrap gap-2"><span class="chip bg-sky">Java</span><span class="chip bg-sky">JavaFX</span><span class="chip bg-sky">SQLite</span><span class="chip bg-sky">JDBC</span><span class="chip bg-sky">SQL</span><span class="chip bg-sky">IntelliJ IDEA</span></div>
       </article>
       <article class="card bg-white">
         <span class="tag">PROGRAMMERS' DEN · WEB</span>
@@ -183,8 +188,9 @@
     <div class="mb-9 flex items-center gap-3.5"><img src="assets/flower-pink.svg" alt="" class="h-10 w-10"><h2 class="h2">Inventory</h2></div>
     <div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-8">
       <div class="bg-pinkbg p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">SECURITY &amp; CTF</h3><div class="flex flex-wrap gap-2" data-skills="Linux,DevTools,CyberChef,Aperisolve,Wireshark,yt-dlp,OSINT,Wayback Machine,Claude Code"></div></div>
-      <div class="bg-lilac p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">LANGUAGES &amp; FRAMEWORKS</h3><div class="flex flex-wrap gap-2" data-skills="Python,Java,SQL,HTML/CSS,Tailwind CSS,Bootstrap"></div></div>
-      <div class="bg-sky p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">TOOLS &amp; APIS</h3><div class="flex flex-wrap gap-2" data-skills="Git,GitHub,Supabase,VS Code,Gemini API,Google GenAI SDK,REST APIs"></div></div>
+      <div class="bg-lilac p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">LANGUAGES &amp; FRAMEWORKS</h3><div class="flex flex-wrap gap-2" data-skills="Python,Java,JavaFX,SQL,HTML/CSS,Tailwind CSS,Bootstrap"></div></div>
+      <div class="bg-sky p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">TOOLS &amp; APIS</h3><div class="flex flex-wrap gap-2" data-skills="Git,GitHub,Supabase,VS Code,IntelliJ IDEA,DB Browser for SQLite,JDBC,SQLite,Gemini API,Google GenAI SDK"></div></div>
+      <div class="bg-mint p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">SOFTWARE ENGINEERING</h3><div class="flex flex-wrap gap-2" data-skills="OOP,Layered architecture,Database design,SQL &amp; JOINs,ACID transactions,Secure queries"></div></div>
       <div class="bg-butter p-[22px] shadow-px"><h3 class="mb-3.5 mt-0 font-arcade text-xs leading-[1.7]">DESIGN &amp; SOFTWARE</h3><div class="flex flex-wrap gap-2" data-skills="Figma,Canva,Cisco Packet Tracer,Microsoft Office"></div></div>
     </div>
     <div class="mt-10 flex flex-wrap gap-x-12 gap-y-4 text-base leading-relaxed">

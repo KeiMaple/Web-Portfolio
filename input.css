@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+  @layer base { img { image-rendering: pixelated; } html { scroll-behavior: smooth; } }
+  @layer components {
+    .btn { @apply inline-flex min-h-12 items-center gap-2.5 px-5 font-pixel font-semibold text-ink no-underline shadow-px transition-transform duration-100 hover:-translate-y-[3px]; }
+    .tag { @apply font-arcade text-[11px] leading-[1.8]; }
+    .card { @apply p-[26px] shadow-px; }
+    .chip { @apply px-2.5 py-[5px] text-sm font-bold; }
+    .h2 { @apply m-0 font-pixel text-[44px] font-bold; }
+  }
+  @media (prefers-reduced-motion: reduce) { .animate-fall, .animate-bob { animation: none; } .btn { transition: none; } }
